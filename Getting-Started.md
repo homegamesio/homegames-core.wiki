@@ -106,3 +106,9 @@ Once you've added your new game and referenced it in `src/games/index.js`, simpl
 Now when you navigate to `homegames.link` in your browser, you should see your new game in the dashboard.
 
 # Contributing
+
+## Issues
+If you encounter any issues with any of this stuff, please don't hesitate to reach out to us. We're always willing to help and feedback of any kind is always appreciated. You can create a [GitHub issue](github.com/homegamesio/homegames/issues), [send us an email](homegames.io), post on [our subreddit](reddit.com/r/homegames), or [tweet at us](twitter.com/homegamesio).
+
+## Adding a game to the repo
+Once you've created your masterpiece,
