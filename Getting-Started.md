@@ -1,4 +1,4 @@
-# Running the app
+# Run the app
 
 # Make a game
 
