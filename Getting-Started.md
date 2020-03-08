@@ -2,4 +2,6 @@
 
 ## Running the app
 
-## Make a Game
+## Make a game
+
+## Contributing
