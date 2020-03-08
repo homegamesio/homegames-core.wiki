@@ -111,4 +111,6 @@ Now when you navigate to `homegames.link` in your browser, you should see your n
 If you encounter any issues with any of this stuff, please don't hesitate to reach out to us. We're always willing to help and feedback of any kind is always appreciated. You can create a [GitHub issue](http://github.com/homegamesio/homegames/issues), [send us an email](http://homegames.io), post on [our subreddit](http://reddit.com/r/homegames), or [tweet at us](http://twitter.com/homegamesio).
 
 ## Adding a game to the repo
-Once you've created your masterpiece,
+Once you've created your game, [create a pull request](https://github.com/homegamesio/homegames/pulls) to merge your branch into the master Homegames branch.
+
+If you're unfamiliar with pull requests, you can learn more [with this info from GitHub](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
