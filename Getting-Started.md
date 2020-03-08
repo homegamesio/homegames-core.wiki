@@ -1,7 +1,5 @@
-# Getting Started
+# Running the app
 
-## Running the app
+# Make a game
 
-## Make a game
-
-## Contributing
+# Contributing
