@@ -39,4 +39,64 @@ You should now be able to navigate to `localhost` in your web browser (or `homeg
 
 # Make a game
 
+To make a new game, you'll need a class that extends the base Homegames `Game` class and add it to the `games` directory. You'll also need to add a reference to your new game in `games/index.js`
+
+The following instructions will show you how to create a new "game" that shows the text "Hello, world!" on a colored background.
+
+## Create a new game file
+
+Create a file called `my-new-game.js` under the `src/games` directory (`homegames/src/games/my-new-game.js`)
+```
+const Game = require('./Game');
+const { GameNode, Colors } = require('squishjs');
+
+class MyNewGame extends Game {
+    constructor() {
+        super();
+        this.root = GameNode(
+            Colors.BLUE, 
+            null, 
+            {x: 0, y: 0}, 
+            {x: 100, y: 100},
+            {x: 50, y: 50, text: 'Hello, world!'}
+        );
+    }
+
+    getRoot() {
+        return this.root;
+    }
+}
+
+module.exports = MyNewGame;
+```
+
+This code imports the base `Game` class from the same directory as well as `GameNode` and `Colors` from `squishjs`, which is essentially the Homegames "engine". A `Game` is a [tree](https://en.wikipedia.org/wiki/Tree_(data_structure)) consisting of `GameNodes`, and the Homegames `squisher` will send a [serialized](https://en.wikipedia.org/wiki/Serialization) version of
+the tree over the network to clients. 
+
+A game simply has to tell the squisher which game node is the root, and the squisher handles the rest.
+
+The game above consists of a single `GameNode` that has a blue background with "Hello, world!" in the center.
+
+## Add it to games/index.js
+
+In `src/games/index.js`, add the following line at the top of the file:
+
+`const MyNewGame = require('./my-new-game');`
+
+Then at the bottom in the `module.exports` object, add the module you just imported, eg.:
+```
+module.exports = {
+    NameTest,
+    TextTest,
+    ...,
+    MyNewGame
+};
+```
+
+## Restart the game server
+Once you've added your new game and referenced it in `src/games/index.js`, simply restart the game server:
+`node game_server.js`
+
+Now when you navigate to `homegames.link` in your browser, you should see your new game in the dashboard.
+
 # Contributing
