@@ -3,7 +3,7 @@ To run Homegames, you'll need:
  - The core Homegames game server (from the [homegames repo](https://github.com/homegamesio/homegames))
  - The Homegames web server (from the [homegames-web repo](https://github.com/homegamesio/homegames-web))
 
-If you're unfamiliar with using Git, here's a pretty good [tutorial from GitHub](https://try.github.io/).
+If you're unfamiliar with [Git](https://en.wikipedia.org/wiki/Git), here's a pretty good [tutorial from GitHub](https://try.github.io/).
 
 The Homegames game server is a [NodeJS](https://nodejs.org/) application that hosts games for clients to access over a local network.
 
