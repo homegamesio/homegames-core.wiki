@@ -24,6 +24,12 @@ Dependencies are managed via [NPM](https://www.npmjs.com/) - Node Package Manage
 
 So basically, make sure you have npm installed, navigate to each directory you want to install dependencies for (eg. `homegames`, `homegames-web`), and run `npm install`. This will create a local directory called `node_modules` which will contain the external code needed to run the app.
 
+The web app uses `webpack` to bundle `app.js` and dependencies in `squishjs` into a single `bundle.js` file. We haven't figured out a good way to add webpack as a dependency in `package.json` because we don't really know what we're doing. My personal method for doing this is installing `webpack` globally via `npm`, eg. 
+
+`npm install -g webpack`.
+
+Once webpack is installed, run it in the same directory as `webpack.config.js`, simply by running the command `webpack`. This will create a file called `bundle.js` in the `web` directory, which is then served by the app server.
+
 ## Running the applications
 Once you've got the code and installed dependencies, you're ready to run the application(s). 
 
