@@ -24,6 +24,19 @@ Dependencies are managed via [NPM](https://www.npmjs.com/) - Node Package Manage
 
 So basically, make sure you have npm installed, navigate to each directory you want to install dependencies for (eg. `homegames`, `homegames-web`), and run `npm install`. This will create a local directory called `node_modules` which will contain the external code needed to run the app.
 
+## Running the applications
+Once you've got the code and installed dependencies, you're ready to run the application(s). 
+
+To run the Homegames game server, navigate to the `homegames` directory and run:
+
+`node game_server.js`
+
+To run the Homegames app server, navigate to the `homegames-web` directory and run:
+
+`node app_server.js`
+
+You should now be able to navigate to `localhost` in your web browser (or `homegames.link`) and see the Homegames dashboard.
+
 # Make a game
 
 # Contributing
